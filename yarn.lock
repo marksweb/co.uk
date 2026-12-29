@@ -2273,8 +2273,8 @@ __metadata:
   linkType: hard
 
 "@netlify/plugin-lighthouse@npm:^6.0.4":
-  version: 6.0.4
-  resolution: "@netlify/plugin-lighthouse@npm:6.0.4"
+  version: 6.0.6
+  resolution: "@netlify/plugin-lighthouse@npm:6.0.6"
   dependencies:
     chalk: "npm:^5.6.2"
     chrome-launcher: "npm:^0.15.0"
@@ -2283,8 +2283,9 @@ __metadata:
     express: "npm:^4.17.1"
     html-minifier-terser: "npm:^7.2.0"
     lighthouse: "npm:^9.6.3"
+    lighthouse-logger: "npm:^1.4.2"
     puppeteer: "npm:24.8.2"
-  checksum: 10c0/afe43d87980692ebef7727ddc6ceca2e2f600cd6dcb03e9168c517fe06b2c071c7089c95e4c013a34a03a31c575be0bc790062fa5d8923c424dbf9ee90ae2f05
+  checksum: 10c0/9bad8ffd0d1e49cfab702ccadb36fb430d90a8318c0e2bf2048bcc81a1e8a2ffb38d4695e43cd8ac38337eb8406151166d6c6fbdfd5ab7d8c7fa99ddad2d88d9
   languageName: node
   linkType: hard
 
@@ -11727,7 +11728,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lighthouse-logger@npm:^1.0.0, lighthouse-logger@npm:^1.3.0":
+"lighthouse-logger@npm:^1.0.0, lighthouse-logger@npm:^1.3.0, lighthouse-logger@npm:^1.4.2":
   version: 1.4.2
   resolution: "lighthouse-logger@npm:1.4.2"
   dependencies:
